@@ -1,0 +1,107 @@
+body {
+  /* background-color: rgb(46, 40, 40); */
+  background-image: linear-gradient(to right, rgb(36, 29, 29), white);
+}
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.form {
+  display: flex;
+  padding-bottom: 3em;
+  background-color: #171717;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 2em;
+  padding-right: 2em;
+  border-radius: 25px;
+  transition: 0.4s ease-in-out;
+  box-shadow: 15px 15px 10px rgb(44, 41, 41);
+}
+.form:hover {
+  /* border: 1px solid black; */
+  transform: scale(1.05);
+}
+#head-title {
+  text-align: center;
+  margin: 2em;
+  color: rgb(225, 225, 225);
+  font-size: 1.2em;
+}
+.login-field {
+  display: flex;
+  align-items: center;
+  justify-content: baseline;
+  gap: 0.5rem;
+  border-radius: 25px;
+  padding: 0.6rem;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #d3d3d3;
+}
+.form .btn {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 2.3en;
+  gap: 0.3em;
+  padding-top: 2.5rem;
+}
+.button-1 {
+  margin-right: o.5em;
+  border: none;
+  padding: 0.5em;
+  padding-left: 1.4rem;
+  padding-right: 1.4em;
+  border-radius: 5px;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+}
+.button-1:hover {
+  background-color: green;
+}
+
+.button-2 {
+  margin-right: o.5em;
+  border: none;
+  padding: 0.5em;
+  padding-left: 1.4rem;
+  padding-right: 1.4em;
+  border-radius: 5px;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+}
+.button-2:hover {
+  background-color: green;
+}
+
+.button-3 {
+  margin-right: o.5em;
+  border: none;
+  padding: 0.5em;
+  padding-left: 1.4rem;
+  padding-right: 1.4em;
+  border-radius: 5px;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+}
+.button-3:hover {
+  background-color: green;
+}
